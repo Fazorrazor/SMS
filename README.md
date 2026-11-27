@@ -1,47 +1,49 @@
-# 🚀 SMS - Stock Management System
+# SMS - Stock Management System
 
-A modern, robust Stock Management System built with React, TypeScript, Vite, and Node.js.
+Stock Management System built with React, TypeScript, Vite, and Node.js for real-time inventory tracking and point-of-sale operations.
 
-## ✨ Features
+## Features
 
-- 📦 **Inventory Management**: Real-time tracking of products, SKUs, and stock levels.
-- 💰 **Sales Tracking**: Complete POS system with payment method support (Cash, Card, Transfer).
-- 📊 **Reports & Analytics**: Daily summaries, revenue tracking, and inventory valuation.
-- 👤 **User Management**: Role-based access control (Admin/Staff).
-- 🌙 **Modern UI**: Tailored theme with dark/light mode and rich micro-interactions.
-- ⚡ **Real-time Updates**: Powered by Socket.io for instant synchronization across devices.
+- **Inventory Management:** Real-time tracking of products, SKUs, and stock levels.
+- **Sales Tracking:** Point-of-sale workflow supporting Cash, Card, and Transfer payment methods.
+- **Reports and Analytics:** Daily summaries, revenue tracking, and inventory valuation charts.
+- **User Management:** Role-based access control for Admin and Staff accounts.
+- **Theme Support:** Dark and light mode interface.
+- **Real-Time Sync:** Socket.io event updates across connected devices.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-- **Frontend**: React 19, Vite, Tailwind CSS, Framer Motion, Recharts, Lucide React.
-- **Backend**: Node.js, Express, Socket.io.
-- **Database**: PostgreSQL (Production) / SQLite (Local development).
-- **Deployment**: GitHub Pages (Frontend) & Render (Backend).
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS, Framer Motion, Recharts
+- **Backend:** Node.js, Express, Socket.io
+- **Database:** PostgreSQL (production) / SQLite (local development)
+- **Deployment:** GitHub Pages (frontend) and Render (backend)
 
-## 🚀 Deployment
+## Deployment
 
 ### Frontend (GitHub Pages)
-The frontend is configured to deploy automatically via **GitHub Actions** on every push to the `main` branch.
-- **SPA Support**: Includes a custom `404.html` fallback to ensure `BrowserRouter` works seamlessly on page refreshes.
-- **Config**: Ensure `base: '/SMS/'` in `vite.config.ts` matches your repository name.
+
+The frontend deploys via GitHub Actions on pushes to `main`.
+
+- **SPA Support:** Uses a `404.html` fallback so `BrowserRouter` routes resolve on page refresh.
+- **Config:** Ensure `base: '/SMS/'` in `vite.config.ts` matches the repository name.
 
 ### Backend (Render)
-This project includes a `render.yaml` Blueprint for one-click deployment.
-1. Connect your GitHub repo to **Render**.
-2. Render will automatically detect the Blueprint and set up:
-   - A Node.js Web Service for the backend.
-   - A managed PostgreSQL database.
-3. Once deployed, update `src/config.ts` with your new backend URL.
 
-## 💻 Local Development
+Includes a `render.yaml` Blueprint for Render deployment:
 
-1. **Clone the repository**:
+1. Connect the repository to Render.
+2. Render provisions the Node.js web service and managed PostgreSQL database from the Blueprint.
+3. Update `src/config.ts` with the deployed backend URL.
+
+## Local Development
+
+1. Clone the repository:
    ```bash
    git clone https://github.com/Fazorrazor/SMS.git
    cd SMS
    ```
 
-2. **Setup Backend**:
+2. Start the backend:
    ```bash
    cd server
    npm install
@@ -49,12 +51,13 @@ This project includes a `render.yaml` Blueprint for one-click deployment.
    npm run dev
    ```
 
-3. **Setup Frontend**:
+3. Start the frontend:
    ```bash
    cd ..
    npm install
    npm run dev
    ```
 
-## 📝 License
+## License
+
 MIT
